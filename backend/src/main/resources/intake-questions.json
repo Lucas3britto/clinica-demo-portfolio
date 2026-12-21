@@ -1,0 +1,341 @@
+[
+  {"id":"sex","label":"Sexo","options":["Feminino","Masculino","Prefiro não informar"],"required":false},
+  {
+    "id": "prior",
+    "label": "Tratamento estético anterior?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "lenses",
+    "label": "Usa lentes de contato?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "cosmetics",
+    "label": "Usa cosméticos faciais?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "sun",
+    "label": "Tem exposição frequente ao sol?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "smoking",
+    "label": "Fuma?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "alcohol",
+    "label": "Consome bebidas alcoólicas?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "diet",
+    "label": "Como avalia sua alimentação?",
+    "options": [
+      "Boa",
+      "Regular",
+      "Péssima"
+    ],
+    "required": true
+  },
+  {
+    "id": "exercise",
+    "label": "Pratica atividade física?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "contraception",
+    "label": "Usa anticoncepcional?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "bowel",
+    "label": "Como é o funcionamento intestinal?",
+    "options": [
+      "1–2 vezes por semana",
+      "1–2 vezes por dia",
+      "3–4 vezes por semana",
+      "Mais de 3 vezes por dia"
+    ],
+    "required": true
+  },
+  {
+    "id": "sleep",
+    "label": "Como avalia a qualidade do sono?",
+    "options": [
+      "Boa",
+      "Regular",
+      "Péssima"
+    ],
+    "required": true
+  },
+  {
+    "id": "pregnant",
+    "label": "Está gestante?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "pregnancies",
+    "label": "Teve gestações anteriores?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "medical",
+    "label": "Está em tratamento médico?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "allergy",
+    "label": "Tem antecedentes alérgicos?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "pacemaker",
+    "label": "Usa marca-passo?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "heart",
+    "label": "Tem alterações cardíacas?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "pressure",
+    "label": "Tem pressão baixa ou alta?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "circulation",
+    "label": "Tem distúrbio circulatório?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "kidney",
+    "label": "Tem distúrbio renal?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "hormones",
+    "label": "Tem distúrbio hormonal ou faz tratamento hormonal?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "digestive",
+    "label": "Tem distúrbio gastrointestinal?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "seizure",
+    "label": "Tem histórico de epilepsia ou convulsão?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "mental",
+    "label": "Tem alterações psicológicas ou psiquiátricas?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "oncology",
+    "label": "Tem antecedentes oncológicos?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "diabetes",
+    "label": "Tem diabetes?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "conditions",
+    "label": "Tem doenças preexistentes?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "dental",
+    "label": "Tem implante dentário?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "skin",
+    "label": "Já fez tratamento dermatológico ou estético?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "plastic",
+    "label": "Já fez cirurgia plástica estética?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "reconstructive",
+    "label": "Já fez cirurgia reparadora?",
+    "options": [
+      "Sim",
+      "Não"
+    ],
+    "required": true
+  },
+  {
+    "id": "goal",
+    "label": "Qual é sua principal queixa ou objetivo?",
+    "options": null,
+    "required": true
+  },
+  {
+    "id": "meds",
+    "label": "Usa medicamentos atualmente?",
+    "options": [
+      "Sim",
+      "Não",
+      "Não sei informar"
+    ],
+    "required": true
+  },
+  {
+    "id": "medDetails",
+    "label": "Quais medicamentos, doses ou outras informações?",
+    "options": null,
+    "required": false
+  },
+  {
+    "id": "nursing",
+    "label": "Está amamentando?",
+    "options": [
+      "Sim",
+      "Não",
+      "Não se aplica",
+      "Prefiro esclarecer com o profissional"
+    ],
+    "required": true
+  },
+  {
+    "id": "reaction",
+    "label": "Já teve reação ou complicação após procedimento estético?",
+    "options": [
+      "Sim",
+      "Não",
+      "Não sei informar"
+    ],
+    "required": true
+  },
+  {
+    "id": "reactionDetails",
+    "label": "Descreva a reação ou complicação",
+    "options": null,
+    "required": false
+  },
+  {
+    "id": "additional",
+    "label": "Deseja acrescentar alguma informação de saúde?",
+    "options": null,
+    "required": false
+  }
+]
